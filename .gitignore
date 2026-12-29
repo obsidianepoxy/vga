@@ -1,0 +1,4 @@
+demo
+*.ppm
+*.o
+.DS_Store
